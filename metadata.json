@@ -1,0 +1,6 @@
+{
+  "name": "InterviewIQ AI",
+  "description": "Practice smarter and interview better with role-specific mock interviews, rubric-based answer evaluation, adaptive follow-ups, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
